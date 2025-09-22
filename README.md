@@ -1,16 +1,54 @@
-# mini_events_registration_app
+# 🎉 Mini Events Registration App
 
-A new Flutter project.
+A Flutter-based mobile application that allows users to create, view, and register for events.  
+The app uses **SQLite (sqflite package)** for local database storage and provides features like event details, QR code generation, and image support.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## ✨ Features
+- 📌 Add new events with:
+  - Title
+  - Description
+  - Date & Time
+  - Location
+  - Event Image
+- 📅 View a list of upcoming events.
+- 🔍 Navigate to a detailed screen for each event.
+- 🖼️ Display event details with image and description.
+- 📲 Generate a **unique QR Code** for each event.
+- 💾 Local database storage using SQLite.
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠️ Tech Stack
+- **Framework:** Flutter  
+- **Language:** Dart  
+- **Database:** SQLite (sqflite)  
+- **State Management:** Flutter Stateful Widgets (without GetX)  
+- **QR Code:** [qr_flutter](https://pub.dev/packages/qr_flutter) package  
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 📸 Screenshots
+(Add screenshots of your app here – Home Screen, Event Detail Screen, QR Code View)
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+```bash
+git clone https://github.com/your-username/mini-events-registration-app.git
+cd mini-events-registration-app
+
+
+
+lib/
+│── main.dart
+│── db/
+│   └── db_helper.dart
+│── models/
+│   └── event_registration_models.dart
+│── screens/
+│   ├── home_screen.dart
+│   └── event_detail_screen.dart
